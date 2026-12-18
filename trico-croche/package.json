@@ -1,0 +1,9 @@
+{
+  "name": "trico-croche",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-strip-types --no-warnings --test test/*.test.ts",
+    "exemplo": "node --experimental-strip-types --no-warnings scripts/exemplo.ts"
+  }
+}
