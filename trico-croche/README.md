@@ -10,6 +10,7 @@ resumo copiável.
 - [docs/ARQUITETURA.md](docs/ARQUITETURA.md): telas e componentes, modelo de dados, ganchos v2/v3, viabilidade × risco
 - [docs/FORMULAS.md](docs/FORMULAS.md): amostra, arredondamento, múltiplos, índice de caimento, raglan
 - [src/core/modelo.ts](src/core/modelo.ts): modelo de dados
+- [docs/capturas/](docs/capturas/): telas da v1.0 no celular
 
 ```bash
 npm install
