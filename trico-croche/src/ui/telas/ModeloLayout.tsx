@@ -1,5 +1,7 @@
 import { useMemo } from 'react';
+import { nuvemConfigurada } from '../../config.ts';
 import { derivar } from '../derivados.ts';
+import { useEstadoSync } from '../sessao.ts';
 import { irPara, type Passo } from '../rotas.ts';
 import { useModelo } from '../useModelo.ts';
 import { Molde } from './Molde.tsx';
@@ -16,6 +18,13 @@ const ESTADO = { carregando: 'Carregando…', salvo: 'Salvo', salvando: 'Salvand
 export function ModeloLayout({ id, passo, avisar }: { id: string; passo: Passo; avisar: (t: string) => void }) {
   const { modelo, estado, atualizar } = useModelo(id);
   const d = useMemo(() => (modelo ? derivar(modelo) : undefined), [modelo]);
+  const sync = useEstadoSync();
+  // Com a nuvem ligada, "Salvo" diz onde: na conta ou só no aparelho (sem conexão).
+  const textoEstado = estado !== 'salvo' || !nuvemConfigurada ? ESTADO[estado]
+    : sync.fase === 'ok' && sync.pendentes === 0 ? 'Salvo na nuvem'
+    : sync.fase === 'erro' ? 'Erro na nuvem'
+    : sync.fase === 'sincronizando' ? 'Enviando…'
+    : 'Salvo no aparelho';
 
   if (estado === 'nao_encontrado') {
     return (
@@ -36,7 +45,7 @@ export function ModeloLayout({ id, passo, avisar }: { id: string; passo: Passo; 
           <input className="nome-modelo" aria-label="Nome do modelo" value={modelo.nome}
             onChange={(e) => { const nome = e.target.value; atualizar((m) => ({ ...m, nome })); }}
             onBlur={(e) => { if (!e.target.value.trim()) atualizar((m) => ({ ...m, nome: 'Modelo sem nome' })); }} />
-          <span className={`estado-salvo estado-salvo--${estado}`} aria-live="polite">{ESTADO[estado]}</span>
+          <span className={`estado-salvo estado-salvo--${estado}`} aria-live="polite">{textoEstado}</span>
         </div>
         <nav className="passos" aria-label="Etapas">
           {PASSOS.map((p, n) => (

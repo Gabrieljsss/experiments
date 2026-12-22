@@ -1,6 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { MOLDES } from '../../core/moldes.ts';
-import { repositorio } from '../../storage/indexeddb.ts';
+import { nuvemConfigurada } from '../../config.ts';
+import { local, repositorio } from '../../storage/indexeddb.ts';
+import { sair } from '../../storage/nuvem.ts';
+import { observarDados, parar, sincronizar } from '../../storage/sincronizacao.ts';
+import { StatusSync } from '../componentes/StatusSync.tsx';
+import { useEstadoSync } from '../sessao.ts';
 import type { ResumoLista } from '../../storage/repositorio.ts';
 import { baixar } from '../baixar.ts';
 import { novoModelo } from '../novoModelo.ts';
@@ -15,13 +20,25 @@ function quando(iso: string): string {
   return d.toLocaleDateString('pt-BR');
 }
 
-export function Home({ avisar }: { avisar: (t: string) => void }) {
+export function Home({ avisar, email }: { avisar: (t: string) => void; email?: string }) {
   const [lista, setLista] = useState<ResumoLista[]>();
   const [erro, setErro] = useState<string>();
   const arquivo = useRef<HTMLInputElement>(null);
 
   const recarregar = () => repositorio.listar().then(setLista, () => setErro('Não foi possível ler os modelos salvos neste navegador.'));
-  useEffect(() => { void recarregar(); }, []);
+  useEffect(() => { void recarregar(); return observarDados(() => void recarregar()); }, []);
+  const sync = useEstadoSync();
+
+  async function sairDaConta() {
+    await sincronizar();
+    const pendentes = (await local.fila()).length;
+    const aviso = pendentes
+      ? `${pendentes} alteração(ões) ainda não foram enviadas e serão perdidas neste aparelho. Sair mesmo assim?`
+      : 'Sair da conta? A cópia dos modelos neste aparelho será apagada (eles continuam na nuvem).';
+    if (!confirm(aviso)) return;
+    parar();
+    try { await sair(); } finally { await local.limpar(); }
+  }
 
   async function criar() {
     const m = novoModelo();
@@ -60,6 +77,16 @@ export function Home({ avisar }: { avisar: (t: string) => void }) {
         </div>
       </header>
 
+      {nuvemConfigurada && email && (
+        <div className="conta">
+          <div className="conta__linha">
+            <span className="conta__email">{email}</span>
+            <button type="button" className="link" onClick={sairDaConta}>Sair</button>
+          </div>
+          <StatusSync estado={sync} onTentar={() => void sincronizar()} />
+        </div>
+      )}
+
       <button type="button" className="botao botao--primario botao--grande" onClick={criar}>+ Novo modelo</button>
 
       <section aria-labelledby="titulo-lista">
@@ -91,7 +118,9 @@ export function Home({ avisar }: { avisar: (t: string) => void }) {
 
       <section className="backup" aria-labelledby="titulo-backup">
         <h2 id="titulo-backup" className="secao-titulo">Backup</h2>
-        <p>Os modelos ficam só neste navegador. Exporte um arquivo de vez em quando para não perder nada.</p>
+        <p>{nuvemConfigurada
+          ? 'Os modelos ficam na sua conta e numa cópia neste aparelho. Se quiser, exporte também um arquivo.'
+          : 'Os modelos ficam só neste navegador. Exporte um arquivo de vez em quando para não perder nada.'}</p>
         <div className="linha-botoes">
           <button type="button" className="botao" onClick={exportarTodos} disabled={!lista?.length}>Exportar todos (.json)</button>
           <button type="button" className="botao" onClick={() => arquivo.current?.click()}>Importar…</button>

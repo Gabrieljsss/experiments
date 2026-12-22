@@ -25,6 +25,7 @@ O núcleo de cálculo está em TypeScript puro e testado (`npm test`, 15 testes;
 | Onde mora | **PWA separado** em `trico-croche/` (Vite + React + TS), com URL própria. Não entra na troca de apps pelo logo do site atual |
 | Carreiras no plano | **Par por padrão** em cada parte (barra, corpo), mostrando a outra opção; a usuária pode desligar (`carreirasPares: false`) |
 | Fator do ponto fantasia | **Neutro (1,0)** por padrão; a usuária indica se é rendado (> 1) ou fechado (< 1) |
+| Onde ficam os dados | **Supabase**, projeto `fwbzoqesfpdqihfhhhhn` (separado do consultório e dos apps de estudo), com login por **e-mail e senha** e cadastro fechado, como no consultório. Cópia no aparelho para funcionar offline |
 
 ---
 
@@ -40,8 +41,12 @@ trico-croche/
 │  │  ├─ moldes.ts     registro de moldes + Retângulo (v1.0) + Raglan simples (v1.1)
 │  │  └─ resumo.ts     texto copiável
 │  ├─ storage/
-│  │  └─ repositorio.ts  interface RepositorioModelos + backup + migrações
-│  │  └─ indexeddb.ts    implementação v1 (IndexedDB direto, sem dependências)
+│  │  ├─ repositorio.ts    interface RepositorioModelos + backup + migrações
+│  │  ├─ indexeddb.ts      cópia local (IndexedDB) + fila de alterações a enviar
+│  │  ├─ mesclagem.ts      decide, por modelo, o que vence (pura, testada)
+│  │  ├─ nuvem.ts          cliente Supabase: login, baixar, enviar (trico_salvar)
+│  │  └─ sincronizacao.ts  envia a fila, baixa a conta, aplica; status para a UI
+│  ├─ config.ts           URL e chave pública do Supabase (vazia = só local)
 │  ├─ ui/
 │  │  ├─ App.tsx, rotas.ts      roteador por hash (#/, #/modelo/:id/setup|molde|resumo)
 │  │  ├─ useModelo.ts           carrega + salva automaticamente (400 ms após cada alteração)
@@ -233,14 +238,18 @@ Exemplo resumido (cachecol do `test/exemplos.ts`, após gerar):
 
 ### Persistência
 
-- IndexedDB, *object store* `modelos` (chave `id`, índice `atualizadoEm`). `localStorage` não
-  serve: limite baixo e escrita síncrona.
-- Pedir `navigator.storage.persist()` no primeiro salvamento para o navegador não apagar os dados.
-- **Backup é obrigatório na v1**, porque sem nuvem limpar o navegador apaga tudo. Exportar e importar
-  `ArquivoBackup` (`{app, schemaVersion, exportadoEm, modelos[]}`). Ao importar, um modelo com
-  `id` já existente entra como cópia (“(importado)”), nunca apaga o que já está salvo.
-- Nuvem no futuro: implementar outra `RepositorioModelos` (os documentos já têm `id` estável
-  e `atualizadoEm` para resolver conflitos por "último ganha").
+- **Fonte da verdade: Supabase**, tabela `public.trico_modelos` (uma linha por modelo; o
+  `ModeloReceita` inteiro em `documento jsonb`, com `nome`, `tecnica`, `molde` e
+  `atualizado_em` ao lado para listar). Estrutura e regras em `supabase/schema.sql`.
+- **Login** por e-mail e senha (Supabase Auth). O app só abre depois de entrar.
+- **Cópia local** em IndexedDB (`modelos`, `fila`, `meta`): as telas leem sempre dela, então tudo
+  funciona sem internet. Cada gravação entra na `fila` e é enviada depois (ver README).
+- **Conflitos:** por modelo, a edição mais recente vence, no app (`mesclagem.ts`) e no banco
+  (`trico_salvar`). Um modelo aberto em dois aparelhos ao mesmo tempo fica com a última edição.
+- **Exclusão** é lógica (`excluido_em`), para propagar entre aparelhos.
+- **Troca de conta:** a cópia local guarda o dono; sair ou entrar com outra conta apaga a cópia.
+- O backup em arquivo (`ArquivoBackup`) continua disponível. Ao importar, um modelo com `id` já
+  existente entra como cópia (“(importado)”), nunca apaga o que já está salvo.
 
 ---
 

@@ -226,3 +226,19 @@ button, input, textarea { font: inherit; color: inherit; }
   .simulador { grid-template-columns: 1fr; justify-items: center; }
 }
 @media (prefers-reduced-motion: reduce) { .toast { transition: none; } }
+
+/* Conta e sincronização */
+.pagina--login { max-width: 440px; padding-top: 48px; }
+.campo__texto { border: 1px solid var(--borda); border-radius: 10px; background: var(--fundo); padding: 10px 12px; min-height: 44px; width: 100%; }
+.campo__texto:focus { border-color: var(--primaria); outline: 2px solid color-mix(in srgb, var(--primaria) 30%, transparent); }
+.conta { display: grid; gap: 2px; padding: 10px 14px; border: 1px solid var(--borda); border-radius: var(--raio); background: var(--cartao); }
+.conta__linha { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.conta__email { font-weight: 600; font-size: .92rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.status-sync { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin: 0; font-size: .85rem; color: var(--suave); }
+.status-sync__texto { flex: 1; min-width: 0; }
+.status-sync__ponto { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--suave); margin-right: 6px; vertical-align: 1px; }
+.status-sync--ok .status-sync__ponto { background: #3c8a5a; }
+.status-sync--sincronizando .status-sync__ponto { background: var(--info); }
+.status-sync--offline .status-sync__ponto { background: var(--atencao); }
+.status-sync--erro { color: var(--erro); }
+.status-sync--erro .status-sync__ponto { background: var(--erro); }
