@@ -12,7 +12,8 @@ Os entregáveis estão divididos assim:
 | 3 | Fórmulas | [`FORMULAS.md`](FORMULAS.md), implementadas em [`src/core/calculos.ts`](../src/core/calculos.ts) e [`src/core/moldes.ts`](../src/core/moldes.ts) |
 | 4 | Viável na v1 × risco | §6 |
 
-O núcleo de cálculo já está escrito em TypeScript puro e testado (`npm test`, 14 testes; `tsc --strict` limpo).
+O núcleo de cálculo está em TypeScript puro e testado (`npm test`, 15 testes; `tsc --strict` limpo).
+**A interface da v1.0 está construída** em `src/ui/` (`npm run dev` para abrir; ver o README).
 `npm run exemplo` imprime o resumo de três modelos de exemplo (cachecol, manta de crochê, raglan).
 
 ### Decisões fechadas na revisão
@@ -40,7 +41,16 @@ trico-croche/
 │  │  └─ resumo.ts     texto copiável
 │  ├─ storage/
 │  │  └─ repositorio.ts  interface RepositorioModelos + backup + migrações
-│  └─ ui/              ← (a construir) telas e componentes
+│  │  └─ indexeddb.ts    implementação v1 (IndexedDB direto, sem dependências)
+│  ├─ ui/
+│  │  ├─ App.tsx, rotas.ts      roteador por hash (#/, #/modelo/:id/setup|molde|resumo)
+│  │  ├─ useModelo.ts           carrega + salva automaticamente (400 ms após cada alteração)
+│  │  ├─ derivados.ts           gauge, caimento, molde e resumo calculados a cada render
+│  │  ├─ novoModelo.ts          padrões do modelo novo e troca de técnica
+│  │  ├─ telas/                 Home, ModeloLayout, Setup, Molde, Resumo
+│  │  ├─ componentes/           CampoNumero, Escolha, Avisos, Simulador, TabelaConversao, EsquemaRetangulo
+│  │  └─ estilos.css            celular primeiro, tema claro/escuro
+│  └─ main.tsx                  monta o app e registra o service worker
 ├─ test/
 └─ docs/
 ```
@@ -48,13 +58,14 @@ trico-croche/
 Regras de dependência: `ui → core`, `ui → storage`, `storage → core (tipos)`. O `core` não
 importa nada de fora. Assim o mesmo núcleo serve a PWA, um futuro app nativo e testes.
 
-**Stack sugerida:** Vite + React (ou Preact) + TypeScript, `vite-plugin-pwa` (service worker e
-manifest), `idb` ou Dexie para IndexedDB, Zustand para o estado do modelo aberto. Sem backend.
+**Stack:** Vite + React + TypeScript, `vite-plugin-pwa` (service worker e manifest). IndexedDB
+sem biblioteca e estado com um hook próprio (`useModelo`), sem Zustand: um modelo aberto por vez
+não pede mais que isso. Sem backend.
 
-**Publicação:** o workflow do GitHub Pages (`.github/workflows/pages.yml`) hoje só copia o site
-estático. Quando a UI existir, ele ganha um passo `npm ci && npm run build` em `trico-croche/` e
-copia `trico-croche/dist` para `_site/trico-croche/` (Vite com `base: '/<repo>/trico-croche/'`, e
-o escopo do service worker restrito a essa pasta, para não interferir nos outros apps).
+**Publicação:** o workflow do GitHub Pages (`.github/workflows/pages.yml`) roda os testes, faz o
+build em `trico-croche/` e copia `dist/` para `_site/trico-croche/`. O Vite usa `base: './'`, então
+o app funciona em qualquer subpasta, e o service worker fica restrito a `trico-croche/`, sem
+interferir nos outros apps do site.
 
 ### Fluxo de dados
 
@@ -226,8 +237,8 @@ Exemplo resumido (cachecol do `test/exemplos.ts`, após gerar):
   serve: limite baixo e escrita síncrona.
 - Pedir `navigator.storage.persist()` no primeiro salvamento para o navegador não apagar os dados.
 - **Backup é obrigatório na v1**, porque sem nuvem limpar o navegador apaga tudo. Exportar e importar
-  `ArquivoBackup` (`{app, schemaVersion, exportadoEm, modelos[]}`). Ao importar, o mesmo `id`
-  pergunta se substitui ou duplica.
+  `ArquivoBackup` (`{app, schemaVersion, exportadoEm, modelos[]}`). Ao importar, um modelo com
+  `id` já existente entra como cópia (“(importado)”), nunca apaga o que já está salvo.
 - Nuvem no futuro: implementar outra `RepositorioModelos` (os documentos já têm `id` estável
   e `atualizadoEm` para resolver conflitos por "último ganha").
 
@@ -304,7 +315,7 @@ esforço de UI e de validação com tricoteiras reais.
 
 | Fase | Conteúdo |
 |---|---|
-| **v1.0** | Home, Setup, simulador, Retângulo, Resumo, backup JSON, PWA |
+| **v1.0** ✅ | Home, Setup, simulador, Retângulo, Resumo, backup JSON, PWA (construída) |
 | **v1.1** | Raglan top-down simples; amostra separada da barra na UI; calibrar o simulador |
 | **v2** | Editor de seções (`geometria`, `marcadores`), espelhamento, regras manuais (`origem: 'usuario'`), afinamento de mangas |
 | **v3** | Top-down completo, `EventoCarreira[]` (tabela carreira a carreira com contagem), multi-tamanho, PDF, nuvem opcional |

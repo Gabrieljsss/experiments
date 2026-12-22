@@ -140,12 +140,19 @@ export type TabelaMedidas = Record<Id, Partial<Record<ChaveMedida, number>>>;
 
 export type TipoMolde = 'retangulo' | 'raglan_topdown';
 
+export type ModoArredondamento = 'proximo' | 'cima' | 'baixo';
+
+/** Chaves das conversões do retângulo (linhas da tabela de conversão). */
+export type ChaveConversaoRetangulo = 'largura' | 'larguraBarra' | 'alturaBarra' | 'altura';
+
 export interface ParamsRetangulo {
   /** Pontos de ourela em cada lado (fora do múltiplo). */
   ourelas: number;
   barra?: { onde: 'inferior' | 'inferior_superior' };
   /** Arredondar carreiras de cada parte para par (termina sempre do mesmo lado). Padrão: true. */
   carreirasPares?: boolean;
+  /** Escolha da usuária na tabela de conversão (padrão: 'proximo'). */
+  arredondamento?: Partial<Record<ChaveConversaoRetangulo, ModoArredondamento>>;
 }
 
 export interface ParamsRaglan {

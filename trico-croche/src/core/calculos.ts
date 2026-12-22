@@ -2,7 +2,9 @@
  * Fórmulas puras (sem DOM, sem armazenamento). Ver docs/FORMULAS.md.
  */
 import { CAIMENTO, CATEGORIAS, PONTOS } from './catalogo.ts';
-import type { Amostra, Aviso, ConfigPonto, Ferramenta, Fio, Multiplo, Tecnica } from './modelo.ts';
+import type { Amostra, Aviso, ConfigPonto, Ferramenta, Fio, ModoArredondamento, Multiplo, Tecnica } from './modelo.ts';
+
+export type { ModoArredondamento };
 
 // ---------------------------------------------------------------------------
 // 1. Amostra
@@ -29,8 +31,6 @@ export function calcularGauge(a: Pick<Amostra, 'larguraCm' | 'pontos' | 'alturaC
 // ---------------------------------------------------------------------------
 // 2. Arredondamento com restrições (múltiplos, ourelas, paridade)
 // ---------------------------------------------------------------------------
-
-export type ModoArredondamento = 'proximo' | 'cima' | 'baixo';
 
 /**
  * Exige que (n − fora) = de × k + mais, com k ≥ 0.
@@ -220,7 +220,7 @@ export function indiceCaimento(input: {
       avisos.push({
         nivel: 'atencao',
         codigo: 'agulha_fora_faixa',
-        mensagem: `Agulha ${ferramenta.diametroMm} mm fora da faixa usual (${min}–${max} mm) para fio ${CATEGORIAS[fio.categoria].nome.toLowerCase()}.`,
+        mensagem: `Agulha ${fmt(ferramenta.diametroMm, 2)} mm fora da faixa usual (${fmt(min, 2)}–${fmt(max, 2)} mm) para fio ${CATEGORIAS[fio.categoria].nome.toLowerCase()}.`,
       });
     }
   }

@@ -23,11 +23,23 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - uses: actions/configure-pages@v5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: trico-croche/package-lock.json
+      - name: Build Tricô & Crochê (PWA)
+        working-directory: trico-croche
+        run: |
+          npm ci
+          npm test
+          npm run build
       # Static site: only ship what the browser needs
       - name: Assemble site
         run: |
           mkdir _site
           cp -r index.html app _site/
+          cp -r trico-croche/dist _site/trico-croche
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:

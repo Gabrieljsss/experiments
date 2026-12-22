@@ -8,7 +8,7 @@ import {
   type Conversao, type Gauge, type Restricao,
 } from './calculos.ts';
 import type {
-  Amostra, Aviso, ChaveMedida, Id, ModeloReceita, Multiplo, ParamsRaglan, ParamsRetangulo,
+  Amostra, Aviso, ChaveConversaoRetangulo, ChaveMedida, Id, ModeloReceita, Multiplo, ParamsRaglan, ParamsRetangulo,
   NovaRegra, Regra, Ritmo, Secao, TipoMolde,
 } from './modelo.ts';
 
@@ -93,6 +93,7 @@ export const retangulo: GeradorMolde = {
     if (!largura || !comprimento) return faltando(['largura', 'comprimento'].filter((k) => !med[k]));
     if (m.molde.tipo !== 'retangulo') throw new Error('molde errado');
     const p: ParamsRetangulo = m.molde.params;
+    const modo = (k: ChaveConversaoRetangulo) => p.arredondamento?.[k] ?? 'proximo';
 
     const aP = amostraPorId(m);
     const gP = calcularGauge(aP);
@@ -117,16 +118,18 @@ export const retangulo: GeradorMolde = {
     let pontosCorpo: number;
     let pontosBarra: number | undefined;
     const conjunto = temBarra && aB.id === aP.id
-      ? converter(largura, gP.ptsPorCm, { restricoes: [...restCorpo, ...restBarra] })
+      ? converter(largura, gP.ptsPorCm, { restricoes: [...restCorpo, ...restBarra], modo: modo('largura') })
       : undefined;
-    if (conjunto && !conjunto.avisos.some((a) => a.nivel !== 'info')) {
+    // Aceita o número único se não houver erro e o desvio for pequeno (ou se a usuária escolheu o arredondamento).
+    const escolheuLargura = p.arredondamento?.largura !== undefined;
+    if (conjunto && !conjunto.avisos.some((a) => a.nivel === 'erro' || (a.nivel === 'atencao' && !escolheuLargura))) {
       conv.largura = conjunto;
       pontosCorpo = pontosBarra = conjunto.valor;
     } else {
-      conv.largura = converter(largura, gP.ptsPorCm, { restricoes: restCorpo });
+      conv.largura = converter(largura, gP.ptsPorCm, { restricoes: restCorpo, modo: modo('largura') });
       pontosCorpo = conv.largura.valor;
       if (temBarra) {
-        conv.larguraBarra = converter(largura, gB.ptsPorCm, { restricoes: restBarra });
+        conv.larguraBarra = converter(largura, gB.ptsPorCm, { restricoes: restBarra, modo: modo('larguraBarra') });
         pontosBarra = conv.larguraBarra.valor;
       }
     }
@@ -137,13 +140,14 @@ export const retangulo: GeradorMolde = {
     const par: Restricao[] = p.carreirasPares === false ? [] : [{ multiplo: { de: 2, mais: 0 }, rotulo: 'número par de carreiras' }];
     let alturaBarraReal = 0;
     if (temBarra) {
-      conv.alturaBarra = converter(m.ponto.barra!.alturaCm, gB.carrPorCm, { unidade: 'carreiras', restricoes: par });
+      conv.alturaBarra = converter(m.ponto.barra!.alturaCm, gB.carrPorCm, { unidade: 'carreiras', restricoes: par, modo: modo('alturaBarra') });
       alturaBarraReal = conv.alturaBarra.realCm;
     }
     const alturaCorpo = comprimento - nBarras * alturaBarraReal;
     const multCarr = m.ponto.codigo === 'fantasia' ? m.ponto.fantasia?.multiploCarreiras : undefined;
     conv.altura = converter(alturaCorpo, gP.carrPorCm, {
       unidade: 'carreiras',
+      modo: modo('altura'),
       restricoes: [...par, ...(multCarr ? [{ multiplo: multCarr, rotulo: `repetição de ${multCarr.de} carreiras` }] : [])],
     });
 

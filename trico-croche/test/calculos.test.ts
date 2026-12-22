@@ -120,3 +120,10 @@ test('retângulo arredonda carreiras para par (e pode desligar)', () => {
   if (m.molde.tipo === 'retangulo') m.molde.params.carreirasPares = false;
   assert.equal(corpo(m), 61);
 });
+
+test('retângulo respeita a escolha de arredondamento', () => {
+  const m = cachecol();
+  if (m.molde.tipo === 'retangulo') m.molde.params.arredondamento = { largura: 'cima' };
+  const montar = gerarMolde(m).regras.find((r) => r.tipo === 'montar')!;
+  assert.equal(montar.tipo === 'montar' && montar.pontos, 48);
+});
