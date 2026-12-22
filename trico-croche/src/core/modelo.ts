@@ -74,7 +74,7 @@ export interface PontoFantasia {
   multiploPontos?: Multiplo;
   /** Repetição vertical (ex.: padrão de 6 carreiras). */
   multiploCarreiras?: Multiplo;
-  /** 1 = como o ponto básico; >1 = mais aberto/rendado. Usado no simulador. */
+  /** 1 = neutro (padrão); >1 = rendado/aberto; <1 = fechado/texturizado. Usado no simulador. */
   fatorAbertura?: number;
 }
 
@@ -166,6 +166,7 @@ export type Origem = 'molde' | 'usuario';
 export type PapelSecao =
   | 'painel'
   | 'pala'
+  | 'corpo'
   | 'frente'
   | 'costas'
   | 'manga'

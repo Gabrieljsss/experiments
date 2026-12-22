@@ -312,7 +312,7 @@ export const raglanTopDown: GeradorMolde = {
           { id: 'mk-3', rotulo: 'frente|manga D', pontoIndice: costas + 2 * r + manga + frente },
           { id: 'mk-4', rotulo: 'manga D|costas', pontoIndice: costas + 3 * r + 2 * manga + frente },
         ] },
-      { ...base, id: 'corpo', nome: 'Corpo', papel: 'frente', ordem: 1, alvo: { larguraCm: med.busto! + p.folgaCorpoCm }, pontos: corpoTotal, derivaDe: 'pala' },
+      { ...base, id: 'corpo', nome: 'Corpo', papel: 'corpo', ordem: 1, alvo: { larguraCm: med.busto! + p.folgaCorpoCm }, pontos: corpoTotal, derivaDe: 'pala' },
       { ...base, id: 'manga-e', nome: 'Manga esquerda', papel: 'manga', ordem: 2, alvo: { larguraCm: med.braco! + p.folgaBracoCm }, pontos: mangaTotal, derivaDe: 'pala' },
       { ...base, id: 'manga-d', nome: 'Manga direita', papel: 'manga', ordem: 3, alvo: { larguraCm: med.braco! + p.folgaBracoCm }, pontos: mangaTotal, derivaDe: 'pala',
         simetria: { tipo: 'espelho', de: 'manga-e', eixo: 'vertical' } },

@@ -36,7 +36,7 @@ export const PONTOS: Record<Tecnica, InfoPonto[]> = {
     {
       codigo: 'fantasia',
       nome: 'Ponto fantasia',
-      fatorAbertura: 1.1,
+      fatorAbertura: 1.0, // neutro; a usuária informa se é rendado (>1) ou fechado (<1)
       descricao: 'Padrão livre com legenda e múltiplo opcional.',
     },
   ],
@@ -76,7 +76,7 @@ export const PONTOS: Record<Tecnica, InfoPonto[]> = {
     {
       codigo: 'fantasia',
       nome: 'Ponto fantasia',
-      fatorAbertura: 1.1,
+      fatorAbertura: 1.0, // neutro; a usuária informa se é rendado (>1) ou fechado (<1)
       subida: { correntinhas: 1, contaComoPonto: false },
       descricao: 'Padrão livre com legenda e múltiplo opcional.',
     },

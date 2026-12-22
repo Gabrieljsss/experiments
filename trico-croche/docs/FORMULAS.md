@@ -149,8 +149,8 @@ sem amostra:       I = (agulha ÷ d) ÷ razão_agulha_ideal[técnica] × fator_p
 
 | `fator_ponto` | |
 |---|---|
-| Tricô: meia 1,0 · tricô (liga) 0,95 · fantasia 1,1 (ou o informado) | |
-| Crochê: pbx 0,8 · pb 0,9 · mpa 1,0 · pa 1,15 · fantasia 1,1 (ou o informado) | |
+| Tricô: meia 1,0 · tricô (liga) 0,95 · fantasia 1,0 (ou o informado) | |
+| Crochê: pbx 0,8 · pb 0,9 · mpa 1,0 · pa 1,15 · fantasia 1,0 (ou o informado) | |
 
 ### 5.3 Classes
 
