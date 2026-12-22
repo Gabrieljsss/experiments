@@ -7,6 +7,6 @@
  * Com a chave vazia, o app funciona só no navegador (modo local).
  */
 export const SUPABASE_URL = 'https://fwbzoqesfpdqihfhhhhn.supabase.co';
-export const SUPABASE_KEY = '';
+export const SUPABASE_KEY = 'sb_publishable_FUX0EovLqAim5sa4KFy22w_h4Qngd9J';
 
 export const nuvemConfigurada = !!(SUPABASE_URL && SUPABASE_KEY);

@@ -2,7 +2,7 @@
 
 PWA para montar receitas de tricô e crochê a partir da amostra. Os modelos ficam no **Supabase**
 (projeto `fwbzoqesfpdqihfhhhhn`), com login por e-mail e senha, e numa cópia no aparelho para
-funcionar sem internet. Sem a chave do Supabase em `src/config.ts`, o app funciona só no navegador.
+funcionar sem internet. A chave pública já está em `src/config.ts` (sem ela, o app funciona só no navegador).
 
 **v1.0:** Home com lista de modelos · Setup (técnica, fio e agulha, ponto com fantasia e barra,
 amostra, simulador de caimento) · molde Retângulo/painel com conversão e arredondamento visível ·
