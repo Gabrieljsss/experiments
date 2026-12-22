@@ -144,6 +144,8 @@ export interface ParamsRetangulo {
   /** Pontos de ourela em cada lado (fora do múltiplo). */
   ourelas: number;
   barra?: { onde: 'inferior' | 'inferior_superior' };
+  /** Arredondar carreiras de cada parte para par (termina sempre do mesmo lado). Padrão: true. */
+  carreirasPares?: boolean;
 }
 
 export interface ParamsRaglan {

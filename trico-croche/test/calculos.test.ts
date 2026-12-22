@@ -111,3 +111,12 @@ test('resumo copiável', () => {
   assert.match(t, /INSTRUÇÕES/);
   assert.match(t, /Montar 44 pontos/);
 });
+
+test('retângulo arredonda carreiras para par (e pode desligar)', () => {
+  const m = manta();
+  m.medidas = { unico: { largura: 80, comprimento: 101 } }; // 101 × 0,6 = 60,6
+  const corpo = (x: typeof m) => gerarMolde(x).secoes.find((s) => s.id === 'painel')!.carreiras;
+  assert.equal(corpo(m), 60);
+  if (m.molde.tipo === 'retangulo') m.molde.params.carreirasPares = false;
+  assert.equal(corpo(m), 61);
+});

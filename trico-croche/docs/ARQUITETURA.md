@@ -12,8 +12,18 @@ Os entregáveis estão divididos assim:
 | 3 | Fórmulas | [`FORMULAS.md`](FORMULAS.md), implementadas em [`src/core/calculos.ts`](../src/core/calculos.ts) e [`src/core/moldes.ts`](../src/core/moldes.ts) |
 | 4 | Viável na v1 × risco | §6 |
 
-O núcleo de cálculo já está escrito em TypeScript puro e testado (`npm test`, 13 testes; `tsc --strict` limpo).
+O núcleo de cálculo já está escrito em TypeScript puro e testado (`npm test`, 14 testes; `tsc --strict` limpo).
 `npm run exemplo` imprime o resumo de três modelos de exemplo (cachecol, manta de crochê, raglan).
+
+### Decisões fechadas na revisão
+
+| Tema | Decisão |
+|---|---|
+| Nomenclatura | **Ponto meia = jersey** (meia e tricô alternados) e **ponto tricô = liga** (todas as carreiras iguais). Cada ponto mostra uma descrição curta na tela |
+| Molde da v1.0 | **Retângulo/Painel**. Raglan top-down simples na **v1.1** |
+| Onde mora | **PWA separado** em `trico-croche/` (Vite + React + TS), com URL própria. Não entra na troca de apps pelo logo do site atual |
+| Carreiras no plano | **Par por padrão** em cada parte (barra, corpo), mostrando a outra opção; a usuária pode desligar (`carreirasPares: false`) |
+| Fator do ponto fantasia | **Neutro (1,0)** por padrão; a usuária indica se é rendado (> 1) ou fechado (< 1) |
 
 ---
 
@@ -40,6 +50,11 @@ importa nada de fora. Assim o mesmo núcleo serve a PWA, um futuro app nativo e 
 
 **Stack sugerida:** Vite + React (ou Preact) + TypeScript, `vite-plugin-pwa` (service worker e
 manifest), `idb` ou Dexie para IndexedDB, Zustand para o estado do modelo aberto. Sem backend.
+
+**Publicação:** o workflow do GitHub Pages (`.github/workflows/pages.yml`) hoje só copia o site
+estático. Quando a UI existir, ele ganha um passo `npm ci && npm run build` em `trico-croche/` e
+copia `trico-croche/dist` para `_site/trico-croche/` (Vite com `base: '/<repo>/trico-croche/'`, e
+o escopo do service worker restrito a essa pasta, para não interferir nos outros apps).
 
 ### Fluxo de dados
 
@@ -220,13 +235,14 @@ Exemplo resumido (cachecol do `test/exemplos.ts`, após gerar):
 
 ## 5. Molde base na v1
 
-**Recomendação:** lançar a **v1.0 com Retângulo/Painel** e entregar o **Raglan top-down simples na
+**Decidido:** a **v1.0 sai com Retângulo/Painel** e o **Raglan top-down simples entra na
 v1.1**, com o mesmo motor. As duas coisas já estão implementadas no núcleo; a diferença é o
 esforço de UI e de validação com tricoteiras reais.
 
 - **Retângulo** (cachecol, manta, frente/costas retas): largura e comprimento, ourelas, barra
   inferior ou inferior e superior, ponto fantasia com múltiplo. Se barra e corpo não fecham no
-  mesmo número, gera a carreira de transição com aumentos ou diminuições distribuídos.
+  mesmo número, gera a carreira de transição com aumentos ou diminuições distribuídos. As
+  carreiras de cada parte saem pares por padrão.
 - **Raglan simples:** decote, busto, braço, profundidade, axila e folgas. Divide em
   costas/manga/frente/manga (1/3, 1/6, 1/3, 1/6), calcula as voltas de aumento do corpo e das
   mangas **separadamente** (as mangas param antes) e o ritmo que cabe na profundidade. Fica
@@ -260,7 +276,7 @@ esforço de UI e de validação com tricoteiras reais.
 | **Seletor de espessura "Não sei/Outro"** | Sem dado não há estimativa | Cair para a amostra (comparação com a agulha, confiança baixa) ou ocultar o índice |
 | **Raglan simples** | Proporções 1/3–1/6 não servem a todos os corpos; decote sem elevação nas costas | Lançar na v1.1, avisos de desvio de corpo/manga, texto "molde básico" |
 | **Raglan em crochê** | Carreiras altas deixam o ritmo grosseiro | Aviso `raglan_croche`; deixar ajuste manual para a v2 |
-| **Nomenclatura regional** | "ponto meia" e "ponto tricô" variam entre regiões e autoras | Descrição de cada ponto na UI; textos em catálogo (fácil trocar ou traduzir) |
+| **Nomenclatura regional** | "ponto meia" e "ponto tricô" variam entre regiões e autoras | Convenção fixada (meia = jersey, tricô = liga), com descrição de cada ponto na UI; textos em catálogo (fácil trocar ou traduzir) |
 | **Perda de dados locais** | Usuária limpa o navegador | `storage.persist()`, lembrete de backup após N edições |
 
 ### Alto risco. Fora da v1 (já é o escopo cortado)

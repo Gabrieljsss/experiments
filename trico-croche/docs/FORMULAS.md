@@ -88,10 +88,16 @@ não há bordas para simetrizar.
 ## 4. Altura e crochê
 
 ```
-carreiras_barra = round(altura_barra × carr/cm_barra)
+carreiras_barra = converter(altura_barra × carr/cm_barra, par)
 altura_corpo    = comprimento − nº_barras × (carreiras_barra ÷ carr/cm_barra)
-carreiras_corpo = converter(altura_corpo, carr/cm, múltiplo vertical)
+carreiras_corpo = converter(altura_corpo, carr/cm, par + múltiplo vertical)
 ```
+
+**Carreiras pares (peças no plano):** por padrão, cada parte tem número par de carreiras
+(restrição "múltiplo de 2 + 0"), para terminar sempre do mesmo lado do trabalho. Ela se combina
+com o múltiplo vertical do ponto fantasia (padrão de 3 carreiras + par = múltiplo de 6). Pode ser
+desligada no molde. Exemplo: 101 cm × 0,6 carr/cm = 60,6 → **60** (com par) ou 61 (livre). Em
+redondo (raglan) a restrição não se aplica.
 
 Cachecol: barra 4 cm × 2,4 = 9,6 → 10 carreiras (4,17 cm); corpo 160 − 2 × 4,17 = 151,7 cm ×
 2,4 = **364** carreiras. O comprimento final fecha em 160 cm porque o corpo absorve o

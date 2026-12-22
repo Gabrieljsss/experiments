@@ -133,16 +133,18 @@ export const retangulo: GeradorMolde = {
 
     // Altura: desconta as barras do comprimento total.
     const nBarras = temBarra ? (p.barra!.onde === 'inferior_superior' ? 2 : 1) : 0;
+    // Peça no plano: carreiras pares por padrão, para terminar sempre do mesmo lado.
+    const par: Restricao[] = p.carreirasPares === false ? [] : [{ multiplo: { de: 2, mais: 0 }, rotulo: 'número par de carreiras' }];
     let alturaBarraReal = 0;
     if (temBarra) {
-      conv.alturaBarra = converter(m.ponto.barra!.alturaCm, gB.carrPorCm, { unidade: 'carreiras' });
+      conv.alturaBarra = converter(m.ponto.barra!.alturaCm, gB.carrPorCm, { unidade: 'carreiras', restricoes: par });
       alturaBarraReal = conv.alturaBarra.realCm;
     }
     const alturaCorpo = comprimento - nBarras * alturaBarraReal;
     const multCarr = m.ponto.codigo === 'fantasia' ? m.ponto.fantasia?.multiploCarreiras : undefined;
     conv.altura = converter(alturaCorpo, gP.carrPorCm, {
       unidade: 'carreiras',
-      restricoes: multCarr ? [{ multiplo: multCarr, rotulo: `repetição de ${multCarr.de} carreiras` }] : [],
+      restricoes: [...par, ...(multCarr ? [{ multiplo: multCarr, rotulo: `repetição de ${multCarr.de} carreiras` }] : [])],
     });
 
     // Seções e regras
