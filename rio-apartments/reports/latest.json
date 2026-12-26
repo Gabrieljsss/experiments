@@ -1,0 +1,3231 @@
+[
+ {
+  "key": "quintoandar:154435704",
+  "keys": [
+   "quintoandar:154435704"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2650,
+  "total": 3660,
+  "area": 74,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua Almirante Cochrane",
+  "published": "2026-12-14T11:56:45+00:00",
+  "published_known": false,
+  "new": true,
+  "metro": [
+   "São Francisco Xavier",
+   284
+  ],
+  "furnished": null,
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/154435704"
+  }
+ },
+ {
+  "key": "quintoandar:154101335",
+  "keys": [
+   "quintoandar:154101335"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2980,
+  "total": 3740,
+  "area": 60,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua São Francisco Xavier",
+  "published": "2026-12-14T11:56:45+00:00",
+  "published_known": false,
+  "new": true,
+  "metro": [
+   "São Francisco Xavier",
+   265
+  ],
+  "furnished": null,
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/154101335"
+  }
+ },
+ {
+  "key": "quintoandar:103246380",
+  "keys": [
+   "quintoandar:103246380"
+  ],
+  "neighborhood": "Laranjeiras",
+  "rent": 2600,
+  "total": 3820,
+  "area": 70,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua General Glicério",
+  "published": "2026-12-14T11:56:45+00:00",
+  "published_known": false,
+  "new": true,
+  "metro": [
+   "Botafogo",
+   1420
+  ],
+  "furnished": null,
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/103246380"
+  }
+ },
+ {
+  "key": "zap:2926925830",
+  "keys": [
+   "zap:2926925830"
+  ],
+  "neighborhood": "Centro",
+  "rent": 2000,
+  "total": 2000,
+  "area": 62,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua General Caldwell 316",
+  "published": "2026-12-12T01:11:28.943000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Central do Brasil",
+   711
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2926925830/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2926925830/"
+  }
+ },
+ {
+  "key": "zap:2926905937",
+  "keys": [
+   "zap:2926905937"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2300,
+  "total": 2996,
+  "area": 42,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Barão de Mesquita 53",
+  "published": "2026-12-11T21:46:41.155000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "São Francisco Xavier",
+   690
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2926905937/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2926905937/"
+  }
+ },
+ {
+  "key": "zap:2926821965",
+  "keys": [
+   "zap:2926821965"
+  ],
+  "neighborhood": "Flamengo",
+  "rent": 1800,
+  "total": 2554,
+  "area": 42,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Buarque de Macedo 36",
+  "published": "2026-12-11T11:24:58.222000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Largo do Machado",
+   334
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2926821965/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2926821965/"
+  }
+ },
+ {
+  "key": "zap:2926817939",
+  "keys": [
+   "zap:2926817939"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2800,
+  "total": 3453,
+  "area": 62,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua Camaragibe",
+  "published": "2026-12-11T11:09:58.999000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Saens Peña",
+   286
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2926817939/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2926817939/"
+  }
+ },
+ {
+  "key": "zap:2926803359",
+  "keys": [
+   "zap:2926803359"
+  ],
+  "neighborhood": "Catete",
+  "rent": 3200,
+  "total": 3600,
+  "area": 56,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Travessa Petúnia 184",
+  "published": "2026-12-11T08:53:35.235000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Catete",
+   413
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2926803359/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2926803359/"
+  }
+ },
+ {
+  "key": "quintoandar:895859013",
+  "keys": [
+   "quintoandar:895859013"
+  ],
+  "neighborhood": "Centro",
+  "rent": 2200,
+  "total": 2740,
+  "area": 49,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Moncorvo Filho",
+  "published": "2026-12-10T21:32:30+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Central do Brasil",
+   403
+  ],
+  "furnished": "mobiliado",
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/895859013"
+  }
+ },
+ {
+  "key": "zap:2926691236",
+  "keys": [
+   "zap:2926691236"
+  ],
+  "neighborhood": "Glória",
+  "rent": 3000,
+  "total": 3760,
+  "area": 42,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Cândido Mendes 16",
+  "published": "2026-12-10T18:19:52.800000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Glória",
+   153
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2926691236/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2926691236/"
+  }
+ },
+ {
+  "key": "zap:2926650951",
+  "keys": [
+   "zap:2926650951"
+  ],
+  "neighborhood": "Ipanema",
+  "rent": 2500,
+  "total": 2500,
+  "area": 100,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Avenida Vieira Souto",
+  "published": "2026-12-10T12:15:13.243000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": null,
+  "furnished": "mobiliado",
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2926650951/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2926650951/"
+  }
+ },
+ {
+  "key": "zap:2926641817",
+  "keys": [
+   "zap:2926641817"
+  ],
+  "neighborhood": "Flamengo",
+  "rent": 2300,
+  "total": 3360,
+  "area": 49,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Travessa Tamoios 32",
+  "published": "2026-12-10T10:01:02.143000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Flamengo",
+   332
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2926641817/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2926641817/"
+  }
+ },
+ {
+  "key": "zap:2926625114",
+  "keys": [
+   "zap:2926625114"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2000,
+  "total": 2845,
+  "area": 41,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Santo Afonso 325",
+  "published": "2026-12-10T07:55:03.407000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Saens Peña",
+   129
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2926625114/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2926625114/"
+  }
+ },
+ {
+  "key": "zap:2926606070",
+  "keys": [
+   "zap:2926606070"
+  ],
+  "neighborhood": "Laranjeiras",
+  "rent": 2600,
+  "total": 3700,
+  "area": 70,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua General Glicério 156",
+  "published": "2026-12-10T05:24:00.595000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Botafogo",
+   1401
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2926606070/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2926606070/"
+  }
+ },
+ {
+  "key": "zap:2926571330",
+  "keys": [
+   "zap:2926571330"
+  ],
+  "neighborhood": "Copacabana",
+  "rent": 3250,
+  "total": 3800,
+  "area": 40,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua General Azevedo Pimentel 7",
+  "published": "2026-12-09T22:53:13.322000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Cardeal Arcoverde",
+   217
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2926571330/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2926571330/"
+  }
+ },
+ {
+  "key": "zap:2926525543",
+  "keys": [
+   "zap:2926525543"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 1980,
+  "total": 2740,
+  "area": 46,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Barão de Mesquita 459",
+  "published": "2026-12-09T17:21:30.567000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Saens Peña",
+   658
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2926525543/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2926525543/"
+  }
+ },
+ {
+  "key": "zap:2926491018",
+  "keys": [
+   "zap:2926491018"
+  ],
+  "neighborhood": "Laranjeiras",
+  "rent": 2000,
+  "total": 2300,
+  "area": 48,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Alice 701",
+  "published": "2026-12-09T12:19:07.438000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Flamengo",
+   1549
+  ],
+  "furnished": "mobiliado",
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2926491018/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2926491018/"
+  }
+ },
+ {
+  "key": "zap:2926379295",
+  "keys": [
+   "zap:2926379295"
+  ],
+  "neighborhood": "Copacabana",
+  "rent": 1600,
+  "total": 1600,
+  "area": 160,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Avenida Nossa Senhora de Copacabana 1386",
+  "published": "2026-12-08T20:52:02.867000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "General Osório",
+   738
+  ],
+  "furnished": "mobiliado",
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2926379295/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2926379295/"
+  }
+ },
+ {
+  "key": "zap:2926342544",
+  "keys": [
+   "zap:2926342544"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 3000,
+  "total": 3790,
+  "area": 52,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Desembargador Izidro 150",
+  "published": "2026-12-08T15:18:36.349000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Uruguai",
+   428
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2926342544/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2926342544/"
+  }
+ },
+ {
+  "key": "zap:2926336329",
+  "keys": [
+   "zap:2926336329"
+  ],
+  "neighborhood": "Copacabana",
+  "rent": 2800,
+  "total": 3738,
+  "area": 48,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Santa Clara 161",
+  "published": "2026-12-08T14:24:35.396000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Siqueira Campos",
+   318
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2926336329/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2926336329/"
+  }
+ },
+ {
+  "key": "zap:2926317520",
+  "keys": [
+   "zap:2926317520"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2500,
+  "total": 3595,
+  "area": 60,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua Major Ávila 200",
+  "published": "2026-12-08T10:56:29.067000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Saens Peña",
+   262
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2926317520/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2926317520/"
+  }
+ },
+ {
+  "key": "zap:2926249832",
+  "keys": [
+   "zap:2926249832"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2800,
+  "total": 3943,
+  "area": 100,
+  "bedrooms": 3,
+  "title": "",
+  "address": "Rua Conde de Bonfim 482",
+  "published": "2026-12-08T01:16:35.165000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Saens Peña",
+   453
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2926249832/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2926249832/"
+  }
+ },
+ {
+  "key": "zap:2926250415",
+  "keys": [
+   "zap:2926250415"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 3000,
+  "total": 3799,
+  "area": 52,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Desembargador Izidro 150",
+  "published": "2026-12-08T01:01:47.263000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Uruguai",
+   428
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2926250415/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2926250415/"
+  }
+ },
+ {
+  "key": "zap:2926209260",
+  "keys": [
+   "zap:2926209260"
+  ],
+  "neighborhood": "Copacabana",
+  "rent": 1800,
+  "total": 1800,
+  "area": 48,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Avenida Prado Júnior 145",
+  "published": "2026-12-07T19:24:06.864000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Cardeal Arcoverde",
+   636
+  ],
+  "furnished": "mobiliado",
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2926209260/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2926209260/"
+  }
+ },
+ {
+  "key": "zap:2926198489",
+  "keys": [
+   "zap:2926198489"
+  ],
+  "neighborhood": "Copacabana",
+  "rent": 2700,
+  "total": 3590,
+  "area": 50,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Figueiredo Magalhães 975",
+  "published": "2026-12-07T18:00:07.224000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Siqueira Campos",
+   478
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2926198489/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2926198489/"
+  }
+ },
+ {
+  "key": "zap:2926172125",
+  "keys": [
+   "zap:2926172125"
+  ],
+  "neighborhood": "Jardim Botânico",
+  "rent": 3900,
+  "total": 3900,
+  "area": 55,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua Lópes Quintas 46",
+  "published": "2026-12-07T14:36:53.537000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Jardim de Alah",
+   2115
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2926172125/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2926172125/"
+  }
+ },
+ {
+  "key": "zap:2925996829",
+  "keys": [
+   "zap:2925996829"
+  ],
+  "neighborhood": "Flamengo",
+  "rent": 2700,
+  "total": 3800,
+  "area": 40,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Marquês de Abrantes",
+  "published": "2026-12-06T01:25:58.620000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": null,
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2925996829/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2925996829/"
+  }
+ },
+ {
+  "key": "zap:2925902149",
+  "keys": [
+   "zap:2925902149"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2500,
+  "total": 3380,
+  "area": 74,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua Almirante Cochrane 56",
+  "published": "2026-12-05T08:39:34.038000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "São Francisco Xavier",
+   284
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2925902149/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2925902149/"
+  }
+ },
+ {
+  "key": "zap:2925870693",
+  "keys": [
+   "zap:2925870693"
+  ],
+  "neighborhood": "Copacabana",
+  "rent": 3000,
+  "total": 3820,
+  "area": 45,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Bolivar 124",
+  "published": "2026-12-05T03:20:30.929000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Cantagalo",
+   278
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2925870693/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2925870693/"
+  }
+ },
+ {
+  "key": "zap:2925852119",
+  "keys": [
+   "zap:2925852119"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2300,
+  "total": 3192,
+  "area": 70,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua Dezoito de Outubro 87",
+  "published": "2026-12-05T00:16:36.757000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Uruguai",
+   599
+  ],
+  "furnished": "mobiliado",
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2925852119/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2925852119/"
+  }
+ },
+ {
+  "key": "zap:2925778563",
+  "keys": [
+   "zap:2925778563"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2600,
+  "total": 3598,
+  "area": 71,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua Henry Ford 250",
+  "published": "2026-12-04T12:53:30.167000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Uruguai",
+   440
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2925778563/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2925778563/"
+  }
+ },
+ {
+  "key": "zap:2925772319",
+  "keys": [
+   "zap:2925772319"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2600,
+  "total": 3677,
+  "area": 50,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua Haddock Lobo",
+  "published": "2026-12-04T11:27:39.123000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Afonso Pena",
+   287
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2925772319/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2925772319/"
+  }
+ },
+ {
+  "key": "zap:2925733985",
+  "keys": [
+   "zap:2925733985"
+  ],
+  "neighborhood": "Copacabana",
+  "rent": 2800,
+  "total": 3550,
+  "area": 42,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Barata Ribeiro 135",
+  "published": "2026-12-04T05:48:33.789000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Cardeal Arcoverde",
+   263
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2925733985/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2925733985/"
+  }
+ },
+ {
+  "key": "zap:2925733572",
+  "keys": [
+   "zap:2925733572"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2600,
+  "total": 3735,
+  "area": 64,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua Santa Sofía 221",
+  "published": "2026-12-04T05:48:33.788000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Saens Peña",
+   372
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2925733572/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2925733572/"
+  }
+ },
+ {
+  "key": "zap:2925695805",
+  "keys": [
+   "zap:2925695805"
+  ],
+  "neighborhood": "Glória",
+  "rent": 3300,
+  "total": 3950,
+  "area": 45,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Cândido Mendes",
+  "published": "2026-12-04T00:13:41.254000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": null,
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2925695805/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2925695805/"
+  }
+ },
+ {
+  "key": "zap:2925600626",
+  "keys": [
+   "zap:2925600626"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2900,
+  "total": 3558,
+  "area": 58,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua Major Ávila 455",
+  "published": "2026-12-03T12:56:40.157000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Saens Peña",
+   485
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2925600626/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2925600626/"
+  }
+ },
+ {
+  "key": "zap:2925574903",
+  "keys": [
+   "zap:2925574903"
+  ],
+  "neighborhood": "Centro",
+  "rent": 2500,
+  "total": 3450,
+  "area": 40,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Avenida Gomes Freire 558",
+  "published": "2026-12-03T08:22:41.248000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Carioca",
+   738
+  ],
+  "furnished": "mobiliado",
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2925574903/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2925574903/"
+  }
+ },
+ {
+  "key": "zap:2925285980",
+  "keys": [
+   "zap:2925285980"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 3000,
+  "total": 3680,
+  "area": 80,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua Aguiar 33",
+  "published": "2026-12-01T21:39:10.195000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "São Francisco Xavier",
+   408
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2925285980/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2925285980/"
+  }
+ },
+ {
+  "key": "zap:2925099527",
+  "keys": [
+   "zap:2925099527"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2300,
+  "total": 2995,
+  "area": 74,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua Doutor Satamini",
+  "published": "2026-11-30T20:06:19.216000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Afonso Pena",
+   313
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2925099527/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2925099527/"
+  }
+ },
+ {
+  "key": "zap:2924584368",
+  "keys": [
+   "zap:2924584368"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2400,
+  "total": 3443,
+  "area": 66,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua Carlos de Vasconcelos 33",
+  "published": "2026-11-27T07:26:02.595000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Saens Peña",
+   490
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2924584368/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2924584368/"
+  }
+ },
+ {
+  "key": "zap:2924525910",
+  "keys": [
+   "zap:2924525910"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2800,
+  "total": 3220,
+  "area": 72,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua General Roca 267",
+  "published": "2026-11-26T23:20:01.820000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Saens Peña",
+   465
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2924525910/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2924525910/"
+  }
+ },
+ {
+  "key": "zap:2924486097",
+  "keys": [
+   "zap:2924486097"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2650,
+  "total": 3520,
+  "area": 74,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua Almirante Cochrane 56",
+  "published": "2026-11-26T16:37:42.004000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "São Francisco Xavier",
+   284
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2924486097/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2924486097/"
+  }
+ },
+ {
+  "key": "zap:2924466086",
+  "keys": [
+   "zap:2924466086"
+  ],
+  "neighborhood": "Flamengo",
+  "rent": 2500,
+  "total": 3200,
+  "area": 40,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Marquês de Paraná 41",
+  "published": "2026-11-26T12:48:24.286000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Flamengo",
+   234
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2924466086/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2924466086/"
+  }
+ },
+ {
+  "key": "zap:2924361077",
+  "keys": [
+   "zap:2924361077"
+  ],
+  "neighborhood": "Centro",
+  "rent": 1300,
+  "total": 1700,
+  "area": 40,
+  "bedrooms": null,
+  "title": "",
+  "address": "Travessa do Ouvidor 15",
+  "published": "2026-11-25T18:59:42.429000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Carioca",
+   390
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2924361077/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2924361077/"
+  }
+ },
+ {
+  "key": "zap:2924319574",
+  "keys": [
+   "zap:2924319574"
+  ],
+  "neighborhood": "Flamengo",
+  "rent": 2700,
+  "total": 3450,
+  "area": 40,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Silveira Martins 147",
+  "published": "2026-11-25T14:04:22.194000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Catete",
+   152
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2924319574/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2924319574/"
+  }
+ },
+ {
+  "key": "zap:2924251035",
+  "keys": [
+   "zap:2924251035"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2500,
+  "total": 3740,
+  "area": 78,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua Haddock Lobo 303",
+  "published": "2026-11-25T03:28:54.051000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Afonso Pena",
+   270
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2924251035/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2924251035/"
+  }
+ },
+ {
+  "key": "zap:2924183137",
+  "keys": [
+   "zap:2924183137"
+  ],
+  "neighborhood": "Catete",
+  "rent": 2200,
+  "total": 2900,
+  "area": 72,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Pedro Américo",
+  "published": "2026-11-24T16:42:43.264000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": null,
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2924183137/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2924183137/"
+  }
+ },
+ {
+  "key": "zap:2924049800",
+  "keys": [
+   "zap:2924049800"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2350,
+  "total": 3320,
+  "area": 67,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua Barão de Mesquita 28",
+  "published": "2026-11-23T19:59:46.651000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "São Francisco Xavier",
+   713
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2924049800/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2924049800/"
+  }
+ },
+ {
+  "key": "zap:2923979104",
+  "keys": [
+   "zap:2923979104"
+  ],
+  "neighborhood": "Copacabana",
+  "rent": 2500,
+  "total": 2500,
+  "area": 100,
+  "bedrooms": 3,
+  "title": "",
+  "address": "Rua Domingos Ferreira 168",
+  "published": "2026-11-23T11:14:25.175000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Siqueira Campos",
+   669
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2923979104/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2923979104/"
+  }
+ },
+ {
+  "key": "zap:2923680543",
+  "keys": [
+   "zap:2923680543"
+  ],
+  "neighborhood": "Copacabana",
+  "rent": 900,
+  "total": 900,
+  "area": 160,
+  "bedrooms": 3,
+  "title": "",
+  "address": "Rua Dias da Rocha",
+  "published": "2026-11-20T20:52:13.409000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": null,
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2923680543/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2923680543/"
+  }
+ },
+ {
+  "key": "zap:2923639354",
+  "keys": [
+   "zap:2923639354"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 3000,
+  "total": 3750,
+  "area": 64,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua Dezoito de Outubro",
+  "published": "2026-11-20T13:55:46.090000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Uruguai",
+   789
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2923639354/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2923639354/"
+  }
+ },
+ {
+  "key": "zap:2923499204",
+  "keys": [
+   "zap:2923499204"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 3600,
+  "total": 4000,
+  "area": 130,
+  "bedrooms": 3,
+  "title": "",
+  "address": "Rua Barão de Mesquita 122",
+  "published": "2026-11-19T16:53:07.229000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Saens Peña",
+   522
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2923499204/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2923499204/"
+  }
+ },
+ {
+  "key": "zap:2923327445",
+  "keys": [
+   "zap:2923327445"
+  ],
+  "neighborhood": "Centro",
+  "rent": 2000,
+  "total": 2500,
+  "area": 47,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Sete de Setembro",
+  "published": "2026-11-18T13:23:57.012000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Carioca",
+   278
+  ],
+  "furnished": "mobiliado",
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2923327445/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2923327445/"
+  }
+ },
+ {
+  "key": "zap:2923165237",
+  "keys": [
+   "zap:2923165237"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2500,
+  "total": 3480,
+  "area": 66,
+  "bedrooms": 2,
+  "title": "",
+  "address": "",
+  "published": "2026-11-17T21:47:33.568000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Saens Peña",
+   452
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2923165237/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2923165237/"
+  }
+ },
+ {
+  "key": "zap:2923136030",
+  "keys": [
+   "zap:2923136030"
+  ],
+  "neighborhood": "Copacabana",
+  "rent": 3100,
+  "total": 3725,
+  "area": 40,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Santa Clara 139",
+  "published": "2026-11-17T20:41:32.502000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Siqueira Campos",
+   339
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2923136030/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2923136030/"
+  }
+ },
+ {
+  "key": "zap:2923073113",
+  "keys": [
+   "zap:2923073113"
+  ],
+  "neighborhood": "Flamengo",
+  "rent": 2300,
+  "total": 2770,
+  "area": 40,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Paissandu 162",
+  "published": "2026-11-17T16:06:08.412000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Flamengo",
+   309
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2923073113/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2923073113/"
+  }
+ },
+ {
+  "key": "zap:2922995170",
+  "keys": [
+   "zap:2922995170"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2800,
+  "total": 3700,
+  "area": 60,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua Alfredo Pinto 35",
+  "published": "2026-11-17T05:20:32.491000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "São Francisco Xavier",
+   180
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2922995170/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2922995170/"
+  }
+ },
+ {
+  "key": "quintoandar:895852412",
+  "keys": [
+   "quintoandar:895852412"
+  ],
+  "neighborhood": "Centro",
+  "rent": 2800,
+  "total": 3612,
+  "area": 84,
+  "bedrooms": 3,
+  "title": "Apartamento mobiliado com três quartos para alugar.",
+  "address": "Avenida Presidente Vargas",
+  "published": "2026-11-17T01:10:54+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Central do Brasil",
+   397
+  ],
+  "furnished": "mobiliado",
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/895852412"
+  }
+ },
+ {
+  "key": "zap:2922496895",
+  "keys": [
+   "zap:2922496895"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2200,
+  "total": 3020,
+  "area": 54,
+  "bedrooms": 1,
+  "title": "",
+  "address": "",
+  "published": "2026-11-14T01:54:04.136000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Saens Peña",
+   176
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2922496895/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2922496895/"
+  }
+ },
+ {
+  "key": "quintoandar:895859143",
+  "keys": [
+   "quintoandar:895859143"
+  ],
+  "neighborhood": "Copacabana",
+  "rent": 3200,
+  "total": 3890,
+  "area": 48,
+  "bedrooms": 1,
+  "title": "Apartamento de 1 quarto disponível para aluguel.",
+  "address": "Avenida Prado Júnior",
+  "published": "2026-11-13T16:37:51+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Cardeal Arcoverde",
+   716
+  ],
+  "furnished": null,
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/895859143"
+  }
+ },
+ {
+  "key": "zap:2922227766",
+  "keys": [
+   "zap:2922227766"
+  ],
+  "neighborhood": "Copacabana",
+  "rent": 3000,
+  "total": 3697,
+  "area": 48,
+  "bedrooms": null,
+  "title": "",
+  "address": "Rua Constante Ramos 53",
+  "published": "2026-11-12T13:22:52.387000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Cantagalo",
+   569
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2922227766/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2922227766/"
+  }
+ },
+ {
+  "key": "zap:2921942037",
+  "keys": [
+   "zap:2921942037"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2900,
+  "total": 3880,
+  "area": 78,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua Santo Afonso 195",
+  "published": "2026-11-11T02:37:06.056000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Saens Peña",
+   102
+  ],
+  "furnished": "mobiliado",
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2921942037/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2921942037/"
+  }
+ },
+ {
+  "key": "zap:2921924545",
+  "keys": [
+   "zap:2921924545"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 1800,
+  "total": 2730,
+  "area": 48,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Silva Guimarães 71",
+  "published": "2026-11-11T00:37:43.577000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Saens Peña",
+   447
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2921924545/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2921924545/"
+  }
+ },
+ {
+  "key": "zap:2921913845",
+  "keys": [
+   "zap:2921913845"
+  ],
+  "neighborhood": "Centro",
+  "rent": 2200,
+  "total": 3700,
+  "area": 63,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Avenida Mem de Sá 93",
+  "published": "2026-11-10T23:14:43.503000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Cinelândia",
+   742
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2921913845/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2921913845/"
+  }
+ },
+ {
+  "key": "zap:2921866457",
+  "keys": [
+   "zap:2921866457"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2550,
+  "total": 3257,
+  "area": 41,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Avenida Maracanã 1001",
+  "published": "2026-11-10T17:31:09.082000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Saens Peña",
+   360
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2921866457/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2921866457/"
+  }
+ },
+ {
+  "key": "zap:2921159659",
+  "keys": [
+   "zap:2921159659"
+  ],
+  "neighborhood": "Centro",
+  "rent": 2200,
+  "total": 3450,
+  "area": 40,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Avenida Gomes Freire 558",
+  "published": "2026-11-05T23:15:19.627000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Carioca",
+   738
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2921159659/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2921159659/"
+  }
+ },
+ {
+  "key": "zap:2921100711",
+  "keys": [
+   "zap:2921100711"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 3000,
+  "total": 3977,
+  "area": 74,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Avenida Maracanã 1552",
+  "published": "2026-11-05T15:19:52.031000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Uruguai",
+   763
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2921100711/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2921100711/"
+  }
+ },
+ {
+  "key": "zap:2920618846",
+  "keys": [
+   "zap:2920618846"
+  ],
+  "neighborhood": "Botafogo",
+  "rent": 3200,
+  "total": 3840,
+  "area": 45,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Álvaro Ramos",
+  "published": "2026-11-03T03:24:57.553000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": null,
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2920618846/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2920618846/"
+  }
+ },
+ {
+  "key": "zap:2920139139",
+  "keys": [
+   "zap:2920139139"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 1900,
+  "total": 2780,
+  "area": 45,
+  "bedrooms": 1,
+  "title": "",
+  "address": "",
+  "published": "2026-10-30T23:57:17.872000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Uruguai",
+   454
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2920139139/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2920139139/"
+  }
+ },
+ {
+  "key": "zap:2920074406",
+  "keys": [
+   "zap:2920074406"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2000,
+  "total": 3500,
+  "area": 70,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua Conde de Bonfim 383",
+  "published": "2026-10-30T16:36:15.478000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Saens Peña",
+   217
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2920074406/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2920074406/"
+  }
+ },
+ {
+  "key": "zap:2919429516",
+  "keys": [
+   "quintoandar:895857865",
+   "zap:2919429516"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2800,
+  "total": 4000,
+  "area": 71,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua Carlos de Laet 67",
+  "published": "2026-10-26T18:36:28.610000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Saens Peña",
+   394
+  ],
+  "furnished": null,
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/895857865",
+   "zap": "https://www.zapimoveis.com.br/imovel/2919429516/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2919429516/"
+  }
+ },
+ {
+  "key": "zap:2919405035",
+  "keys": [
+   "zap:2919405035"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2300,
+  "total": 3049,
+  "area": 40,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Avenida Maracanã 1001",
+  "published": "2026-10-26T15:22:10.302000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Saens Peña",
+   360
+  ],
+  "furnished": "mobiliado",
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2919405035/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2919405035/"
+  }
+ },
+ {
+  "key": "zap:2919387534",
+  "keys": [
+   "zap:2919387534"
+  ],
+  "neighborhood": "Copacabana",
+  "rent": 2800,
+  "total": 3390,
+  "area": 40,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Avenida Prado Júnior 281",
+  "published": "2026-10-26T12:52:39.617000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Cardeal Arcoverde",
+   598
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2919387534/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2919387534/"
+  }
+ },
+ {
+  "key": "zap:2917821060",
+  "keys": [
+   "zap:2917821060"
+  ],
+  "neighborhood": "Catete",
+  "rent": 3200,
+  "total": 3550,
+  "area": 56,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Travessa Petúnia",
+  "published": "2026-10-16T16:23:31.496000+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": null,
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2917821060/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2917821060/"
+  }
+ },
+ {
+  "key": "zap:2917522263",
+  "keys": [
+   "zap:2917522263"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2600,
+  "total": 3954,
+  "area": 68,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua Barão de Itapagipe 401",
+  "published": "2026-10-14T21:24:49.620000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Afonso Pena",
+   560
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2917522263/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2917522263/"
+  }
+ },
+ {
+  "key": "quintoandar:895781389",
+  "keys": [
+   "quintoandar:895781389"
+  ],
+  "neighborhood": "Laranjeiras",
+  "rent": 2200,
+  "total": 2200,
+  "area": 55,
+  "bedrooms": 1,
+  "title": "Apartamento para alugar com 1 quarto.",
+  "address": "Rua Alice",
+  "published": "2026-10-09T21:14:46+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "Flamengo",
+   1420
+  ],
+  "furnished": null,
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/895781389"
+  }
+ },
+ {
+  "key": "quintoandar:895781327",
+  "keys": [
+   "quintoandar:895781327"
+  ],
+  "neighborhood": "Laranjeiras",
+  "rent": 3200,
+  "total": 3750,
+  "area": 86,
+  "bedrooms": 2,
+  "title": "Apartamento mobiliado para aluguel em Laranjeiras, com 2 quartos.",
+  "address": "Rua Alice",
+  "published": "2026-10-09T21:03:46+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Flamengo",
+   1408
+  ],
+  "furnished": "mobiliado",
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/895781327"
+  }
+ },
+ {
+  "key": "zap:2916610953",
+  "keys": [
+   "zap:2916610953"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2400,
+  "total": 3843,
+  "area": 100,
+  "bedrooms": 3,
+  "title": "",
+  "address": "Rua Almirante Cochrane 81",
+  "published": "2026-10-09T01:54:32.174000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "São Francisco Xavier",
+   268
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2916610953/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2916610953/"
+  }
+ },
+ {
+  "key": "zap:2916141867",
+  "keys": [
+   "zap:2916141867"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 3000,
+  "total": 3300,
+  "area": 45,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua José Higino 37",
+  "published": "2026-10-06T14:01:15.665000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Uruguai",
+   688
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2916141867/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2916141867/"
+  }
+ },
+ {
+  "key": "zap:2914831372",
+  "keys": [
+   "zap:2914831372"
+  ],
+  "neighborhood": "Centro",
+  "rent": 2500,
+  "total": 3517,
+  "area": 49,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Avenida Presidente Antônio Carlos 54",
+  "published": "2026-09-28T21:03:49.409000+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "Cinelândia",
+   435
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2914831372/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2914831372/"
+  }
+ },
+ {
+  "key": "zap:2914805680",
+  "keys": [
+   "zap:2914805680"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2600,
+  "total": 3260,
+  "area": 47,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Barão de Mesquita 28",
+  "published": "2026-09-28T17:47:58.147000+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "São Francisco Xavier",
+   713
+  ],
+  "furnished": "mobiliado",
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2914805680/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2914805680/"
+  }
+ },
+ {
+  "key": "quintoandar:895739667",
+  "keys": [
+   "quintoandar:895739667"
+  ],
+  "neighborhood": "Botafogo",
+  "rent": 3120,
+  "total": 3820,
+  "area": 40,
+  "bedrooms": 1,
+  "title": "Apartamento para alugar com 1 quarto.",
+  "address": "Praia de Botafogo",
+  "published": "2026-09-23T00:29:05+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "Botafogo",
+   228
+  ],
+  "furnished": null,
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/895739667"
+  }
+ },
+ {
+  "key": "zap:2913671242",
+  "keys": [
+   "zap:2913671242"
+  ],
+  "neighborhood": "Copacabana",
+  "rent": 2800,
+  "total": 3920,
+  "area": 60,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Siqueira Campos 253",
+  "published": "2026-09-22T20:37:30.609000+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "Siqueira Campos",
+   367
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2913671242/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2913671242/"
+  }
+ },
+ {
+  "key": "zap:2912448417",
+  "keys": [
+   "zap:2912448417"
+  ],
+  "neighborhood": "Centro",
+  "rent": 1400,
+  "total": 2132,
+  "area": 60,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Frei Caneca 148",
+  "published": "2026-09-16T21:52:43.909000+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "Praça Onze",
+   689
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2912448417/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2912448417/"
+  }
+ },
+ {
+  "key": "zap:2912437272",
+  "keys": [
+   "zap:2912437272"
+  ],
+  "neighborhood": "Copacabana",
+  "rent": 2800,
+  "total": 3856,
+  "area": 45,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Santa Clara 352",
+  "published": "2026-09-16T20:38:14.682000+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "Siqueira Campos",
+   560
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2912437272/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2912437272/"
+  }
+ },
+ {
+  "key": "zap:2910860320",
+  "keys": [
+   "zap:2910860320"
+  ],
+  "neighborhood": "Botafogo",
+  "rent": 3200,
+  "total": 3911,
+  "area": 44,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Avenida Venceslau Brás 14",
+  "published": "2026-09-09T12:26:39.901000+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "Botafogo",
+   885
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2910860320/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2910860320/"
+  }
+ },
+ {
+  "key": "zap:2910703525",
+  "keys": [
+   "zap:2910703525"
+  ],
+  "neighborhood": "Centro",
+  "rent": 2700,
+  "total": 3554,
+  "area": 50,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua dos Inválidos 138",
+  "published": "2026-09-08T20:16:54.970000+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "Carioca",
+   304
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2910703525/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2910703525/"
+  }
+ },
+ {
+  "key": "zap:2907951814",
+  "keys": [
+   "zap:2907951814"
+  ],
+  "neighborhood": "Centro",
+  "rent": 1700,
+  "total": 2520,
+  "area": 53,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Frei Caneca 148",
+  "published": "2026-08-26T13:27:45.722000+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "Praça Onze",
+   689
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2907951814/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2907951814/"
+  }
+ },
+ {
+  "key": "zap:2905202298",
+  "keys": [
+   "zap:2905202298"
+  ],
+  "neighborhood": "Centro",
+  "rent": 2350,
+  "total": 3340,
+  "area": 40,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Avenida Gomes Freire 558",
+  "published": "2026-08-13T11:45:45.776000+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "Carioca",
+   738
+  ],
+  "furnished": "mobiliado",
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2905202298/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2905202298/"
+  }
+ },
+ {
+  "key": "zap:2903383112",
+  "keys": [
+   "zap:2903383112"
+  ],
+  "neighborhood": "Botafogo",
+  "rent": 3000,
+  "total": 3650,
+  "area": 45,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Voluntários da Pátria 178",
+  "published": "2026-08-04T20:46:47.091000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Botafogo",
+   468
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2903383112/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2903383112/"
+  }
+ },
+ {
+  "key": "zap:2897951008",
+  "keys": [
+   "zap:2897951008"
+  ],
+  "neighborhood": "Centro",
+  "rent": 1200,
+  "total": 1771,
+  "area": 46,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Leandro Martins 22",
+  "published": "2026-07-09T19:09:36.881000+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "Uruguaiana",
+   286
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2897951008/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2897951008/"
+  }
+ },
+ {
+  "key": "zap:2895638582",
+  "keys": [
+   "zap:2895638582"
+  ],
+  "neighborhood": "Centro",
+  "rent": 1500,
+  "total": 2250,
+  "area": 45,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua de Santana",
+  "published": "2026-06-28T16:07:20.709000+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "Central do Brasil",
+   526
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2895638582/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2895638582/"
+  }
+ },
+ {
+  "key": "zap:2894740773",
+  "keys": [
+   "zap:2894740773"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 3700,
+  "total": 3700,
+  "area": 90,
+  "bedrooms": 3,
+  "title": "",
+  "address": "Rua General Roca 819",
+  "published": "2026-06-24T01:13:50.334000+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "Saens Peña",
+   172
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2894740773/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2894740773/"
+  }
+ },
+ {
+  "key": "zap:2890608694",
+  "keys": [
+   "zap:2890608694"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2800,
+  "total": 3400,
+  "area": 70,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua José Higino 91",
+  "published": "2026-06-03T19:25:45.763000+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "Uruguai",
+   537
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2890608694/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2890608694/"
+  }
+ },
+ {
+  "key": "zap:2887784091",
+  "keys": [
+   "zap:2887784091"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2600,
+  "total": 3638,
+  "area": 86,
+  "bedrooms": 3,
+  "title": "",
+  "address": "Rua Delgado de Carvalho 58",
+  "published": "2026-05-20T13:38:42.359000+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "São Francisco Xavier",
+   484
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2887784091/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2887784091/"
+  }
+ },
+ {
+  "key": "quintoandar:895452781",
+  "keys": [
+   "quintoandar:895452781"
+  ],
+  "neighborhood": "Centro",
+  "rent": 3500,
+  "total": 3998,
+  "area": 44,
+  "bedrooms": 1,
+  "title": "Apartamento mobiliado com 1 quarto para alugar.",
+  "address": "Praça Tiradentes",
+  "published": "2026-05-19T19:34:16+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Carioca",
+   391
+  ],
+  "furnished": "mobiliado",
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/895452781"
+  }
+ },
+ {
+  "key": "zap:2886608399",
+  "keys": [
+   "zap:2886608399"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2500,
+  "total": 3650,
+  "area": 70,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua Antônio Basílio 204",
+  "published": "2026-05-14T15:15:41.073000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Saens Peña",
+   467
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2886608399/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2886608399/"
+  }
+ },
+ {
+  "key": "zap:2886061583",
+  "keys": [
+   "zap:2886061583"
+  ],
+  "neighborhood": "Centro",
+  "rent": 3200,
+  "total": 3889,
+  "area": 65,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Alcântara Machado",
+  "published": "2026-05-12T03:02:19.877000+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "Uruguaiana",
+   386
+  ],
+  "furnished": "mobiliado",
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2886061583/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2886061583/"
+  }
+ },
+ {
+  "key": "zap:2880822524",
+  "keys": [
+   "zap:2880822524"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2800,
+  "total": 3900,
+  "area": 111,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua Aguiar 27",
+  "published": "2026-04-14T20:02:16.333000+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "São Francisco Xavier",
+   388
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2880822524/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2880822524/"
+  }
+ },
+ {
+  "key": "zap:2880788888",
+  "keys": [
+   "zap:2880788888"
+  ],
+  "neighborhood": "Centro",
+  "rent": 2900,
+  "total": 3691,
+  "area": 40,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Avenida Gomes Freire",
+  "published": "2026-04-14T15:21:10.835000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Carioca",
+   734
+  ],
+  "furnished": "mobiliado",
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2880788888/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2880788888/"
+  }
+ },
+ {
+  "key": "zap:2877088113",
+  "keys": [
+   "zap:2877088113"
+  ],
+  "neighborhood": "Centro",
+  "rent": 4000,
+  "total": 4000,
+  "area": 63,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua Riachuelo 405",
+  "published": "2026-03-24T18:54:26.952000+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "Praça Onze",
+   768
+  ],
+  "furnished": "mobiliado",
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2877088113/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2877088113/"
+  }
+ },
+ {
+  "key": "zap:2873676211",
+  "keys": [
+   "zap:2873676211"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2000,
+  "total": 2915,
+  "area": 60,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua Haddock Lobo 191",
+  "published": "2026-03-05T03:33:06.933000+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "Afonso Pena",
+   515
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2873676211/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2873676211/"
+  }
+ },
+ {
+  "key": "zap:2869542583",
+  "keys": [
+   "zap:2869542583"
+  ],
+  "neighborhood": "Centro",
+  "rent": 1700,
+  "total": 2443,
+  "area": 42,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Praça da República 90",
+  "published": "2026-02-09T15:33:54.270000+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "Presidente Vargas",
+   402
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2869542583/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2869542583/"
+  }
+ },
+ {
+  "key": "quintoandar:895197149",
+  "keys": [
+   "quintoandar:895197149"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 3300,
+  "total": 3950,
+  "area": 74,
+  "bedrooms": 2,
+  "title": "Apartamento mobiliado com 2 quartos para alugar.",
+  "address": "Rua Maria Amália",
+  "published": "2025-11-25T01:12:07+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Uruguai",
+   579
+  ],
+  "furnished": "mobiliado",
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/895197149"
+  }
+ },
+ {
+  "key": "quintoandar:895079642",
+  "keys": [
+   "quintoandar:895079642"
+  ],
+  "neighborhood": "Centro",
+  "rent": 2450,
+  "total": 3100,
+  "area": 50,
+  "bedrooms": 1,
+  "title": "Apartamento mobiliado de 1 quarto para aluguel no Centro.",
+  "address": "Rua Riachuelo",
+  "published": "2025-09-03T01:59:35+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Cinelândia",
+   720
+  ],
+  "furnished": "mobiliado",
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/895079642"
+  }
+ },
+ {
+  "key": "quintoandar:895079162",
+  "keys": [
+   "quintoandar:895079162"
+  ],
+  "neighborhood": "Centro",
+  "rent": 2040,
+  "total": 3140,
+  "area": 60,
+  "bedrooms": 2,
+  "title": "Apartamento para aluguel com 2 quartos, ideal para quem busca conforto e praticidades.",
+  "address": "Avenida Rio Branco",
+  "published": "2025-08-28T21:49:15+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "Carioca",
+   156
+  ],
+  "furnished": null,
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/895079162"
+  }
+ },
+ {
+  "key": "quintoandar:895079174",
+  "keys": [
+   "quintoandar:895079174"
+  ],
+  "neighborhood": "Centro",
+  "rent": 2384,
+  "total": 3284,
+  "area": 45,
+  "bedrooms": 1,
+  "title": "Apartamento de 1 quarto no Centro, perfeito para alugar. Localização prática e funcional.",
+  "address": "Avenida Treze de Maio",
+  "published": "2025-08-28T21:46:02+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "Carioca",
+   121
+  ],
+  "furnished": null,
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/895079174"
+  }
+ },
+ {
+  "key": "zap:2831812940",
+  "keys": [
+   "zap:2831812940"
+  ],
+  "neighborhood": "Centro",
+  "rent": 1000,
+  "total": 1796,
+  "area": 60,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Avenida Franklin Roosevelt 71",
+  "published": "2025-08-27T17:55:18.267000+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "Cinelândia",
+   487
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2831812940/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2831812940/"
+  }
+ },
+ {
+  "key": "quintoandar:894724858",
+  "keys": [
+   "quintoandar:894724858"
+  ],
+  "neighborhood": "Centro",
+  "rent": 3427,
+  "total": 3927,
+  "area": 60,
+  "bedrooms": 1,
+  "title": "Apartamento mobiliado com 1 quarto no Centro, ideal para alugar com praticidades e ótima localização urbana.",
+  "address": "Rua Taylor",
+  "published": "2025-01-10T01:13:49+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "Glória",
+   435
+  ],
+  "furnished": "mobiliado",
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/894724858"
+  }
+ },
+ {
+  "key": "quintoandar:894667521",
+  "keys": [
+   "quintoandar:894667521"
+  ],
+  "neighborhood": "Copacabana",
+  "rent": 3950,
+  "total": 3950,
+  "area": 95,
+  "bedrooms": 2,
+  "title": "Apartamento de 2 quartos para alugar em Copacabana.",
+  "address": "Praça Vereador Rocha Leão",
+  "published": "2024-11-01T23:52:07+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Siqueira Campos",
+   547
+  ],
+  "furnished": null,
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/894667521"
+  }
+ },
+ {
+  "key": "quintoandar:894636748",
+  "keys": [
+   "quintoandar:894636748"
+  ],
+  "neighborhood": "Laranjeiras",
+  "rent": 2810,
+  "total": 3660,
+  "area": 50,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Almirante Salgado",
+  "published": "2024-10-04T01:07:06+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Flamengo",
+   1560
+  ],
+  "furnished": null,
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/894636748"
+  }
+ },
+ {
+  "key": "zap:2707020591",
+  "keys": [
+   "zap:2707020591",
+   "zap:2707023358",
+   "zap:2707023657",
+   "zap:2707213000",
+   "zap:2916592741"
+  ],
+  "neighborhood": "Centro",
+  "rent": 1000,
+  "total": 1500,
+  "area": 44,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Sete de Setembro",
+  "published": "2024-04-12T23:18:09.738000+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "Carioca",
+   278
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2916592741/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2916592741/"
+  }
+ },
+ {
+  "key": "zap:2707022069",
+  "keys": [
+   "zap:2707022069",
+   "zap:2821870718"
+  ],
+  "neighborhood": "Centro",
+  "rent": 1000,
+  "total": 1500,
+  "area": 40,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Rua Sete de Setembro",
+  "published": "2024-04-12T23:18:09.736000+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "Carioca",
+   278
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2821870718/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2821870718/"
+  }
+ },
+ {
+  "key": "quintoandar:894400153",
+  "keys": [
+   "quintoandar:894400153"
+  ],
+  "neighborhood": "Centro",
+  "rent": 2800,
+  "total": 3740,
+  "area": 70,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua Senador Dantas",
+  "published": "2024-03-01T02:27:52+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Cinelândia",
+   145
+  ],
+  "furnished": null,
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/894400153"
+  }
+ },
+ {
+  "key": "zap:2664262713",
+  "keys": [
+   "zap:2664262713"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2980,
+  "total": 3660,
+  "area": 60,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua São Francisco Xavier",
+  "published": "2023-10-24T02:36:42.085000+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "São Francisco Xavier",
+   345
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2664262713/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2664262713/"
+  }
+ },
+ {
+  "key": "quintoandar:893992054",
+  "keys": [
+   "quintoandar:893992054"
+  ],
+  "neighborhood": "Centro",
+  "rent": 2490,
+  "total": 2990,
+  "area": 40,
+  "bedrooms": 1,
+  "title": "Apartamento de 1 quarto para alugar no Rio de Janeiro.",
+  "address": "Rua Marquês de Pombal",
+  "published": "2023-03-12T12:49:46+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Praça Onze",
+   668
+  ],
+  "furnished": null,
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/893992054"
+  }
+ },
+ {
+  "key": "quintoandar:893933935",
+  "keys": [
+   "quintoandar:893933935"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2600,
+  "total": 3488,
+  "area": 70,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua Barão de Itapagipe",
+  "published": "2023-01-31T23:55:35+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Afonso Pena",
+   552
+  ],
+  "furnished": null,
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/893933935"
+  }
+ },
+ {
+  "key": "quintoandar:893923636",
+  "keys": [
+   "quintoandar:893923636"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 3000,
+  "total": 3960,
+  "area": 80,
+  "bedrooms": 2,
+  "title": "Apartamento mobiliado com varanda e dois quartos para alugar.",
+  "address": "Beco Dehoul",
+  "published": "2023-01-16T20:11:19+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Saens Peña",
+   437
+  ],
+  "furnished": "mobiliado",
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/893923636"
+  }
+ },
+ {
+  "key": "quintoandar:893670930",
+  "keys": [
+   "quintoandar:893670930"
+  ],
+  "neighborhood": "Botafogo",
+  "rent": 1500,
+  "total": 1700,
+  "area": 40,
+  "bedrooms": 1,
+  "title": "Alugar apartamento em Botafogo, 1 quarto, aceita pets.",
+  "address": "Rua Álvaro Ramos",
+  "published": "2022-05-31T01:36:08+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Cardeal Arcoverde",
+   736
+  ],
+  "furnished": null,
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/893670930"
+  }
+ },
+ {
+  "key": "quintoandar:893604889",
+  "keys": [
+   "quintoandar:893604889"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2800,
+  "total": 3695,
+  "area": 90,
+  "bedrooms": 3,
+  "title": "Apartamento com 3 quartos para alugar. Aproveite este aluguel incrível.",
+  "address": "Rua Haddock Lobo",
+  "published": "2022-05-18T00:35:56+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Afonso Pena",
+   259
+  ],
+  "furnished": null,
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/893604889"
+  }
+ },
+ {
+  "key": "zap:2554925455",
+  "keys": [
+   "zap:2554925455"
+  ],
+  "neighborhood": "Centro",
+  "rent": 2500,
+  "total": 3770,
+  "area": 80,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Avenida Rio Branco 277",
+  "published": "2022-03-16T18:22:23.792000+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "Cinelândia",
+   136
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2554925455/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2554925455/"
+  }
+ },
+ {
+  "key": "quintoandar:893408822",
+  "keys": [
+   "quintoandar:893408822"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2700,
+  "total": 2700,
+  "area": 58,
+  "bedrooms": 2,
+  "title": "Apartamento de dois quartos para alugar, com permissão para animais de estimação.",
+  "address": "Rua Conde de Bonfim",
+  "published": "2021-09-01T00:10:16+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "Uruguai",
+   227
+  ],
+  "furnished": null,
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/893408822"
+  }
+ },
+ {
+  "key": "quintoandar:893327620",
+  "keys": [
+   "quintoandar:893327620"
+  ],
+  "neighborhood": "Glória",
+  "rent": 3200,
+  "total": 3794,
+  "area": 42,
+  "bedrooms": 1,
+  "title": "Apartamento de um quarto na Glória para alugar.",
+  "address": "Rua Santa Cristina",
+  "published": "2021-05-29T01:40:02+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Glória",
+   594
+  ],
+  "furnished": null,
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/893327620"
+  }
+ },
+ {
+  "key": "quintoandar:893305768",
+  "keys": [
+   "quintoandar:893305768"
+  ],
+  "neighborhood": "Centro",
+  "rent": 2500,
+  "total": 3300,
+  "area": 74,
+  "bedrooms": 2,
+  "title": "Alugar apartamento com 2 quartos, 1 suíte. Ideal para você!",
+  "address": "Rua do Resende",
+  "published": "2021-04-30T22:42:55+00:00",
+  "published_known": true,
+  "new": false,
+  "metro": [
+   "Carioca",
+   728
+  ],
+  "furnished": null,
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/893305768"
+  }
+ },
+ {
+  "key": "quintoandar:893178614",
+  "keys": [
+   "quintoandar:893178614"
+  ],
+  "neighborhood": "Glória",
+  "rent": 1749,
+  "total": 2497,
+  "area": 45,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Avenida Augusto Severo",
+  "published": "2020-11-04T20:02:11+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Cinelândia",
+   535
+  ],
+  "furnished": null,
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/893178614"
+  }
+ },
+ {
+  "key": "quintoandar:893185435",
+  "keys": [
+   "quintoandar:893185435"
+  ],
+  "neighborhood": "Centro",
+  "rent": 2800,
+  "total": 4000,
+  "area": 50,
+  "bedrooms": 1,
+  "title": "Apartamento mobiliado de um quarto para aluguel no Centro, com academia no condomínio.",
+  "address": "Rua Riachuelo",
+  "published": "2020-10-31T19:21:30+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Cinelândia",
+   785
+  ],
+  "furnished": "mobiliado",
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/893185435"
+  }
+ },
+ {
+  "key": "quintoandar:893176755",
+  "keys": [
+   "quintoandar:893176755"
+  ],
+  "neighborhood": "Centro",
+  "rent": 1700,
+  "total": 2438,
+  "area": 48,
+  "bedrooms": 1,
+  "title": "Apartamento com 1 quarto disponível para alugar.",
+  "address": "Avenida Gomes Freire",
+  "published": "2020-10-22T04:27:29+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Carioca",
+   710
+  ],
+  "furnished": null,
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/893176755"
+  }
+ },
+ {
+  "key": "quintoandar:893029784",
+  "keys": [
+   "quintoandar:893029784"
+  ],
+  "neighborhood": "Centro",
+  "rent": 3800,
+  "total": 3800,
+  "area": 90,
+  "bedrooms": 5,
+  "title": "",
+  "address": "Rua Dom Gerardo",
+  "published": "2020-04-24T21:53:12+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Uruguaiana",
+   667
+  ],
+  "furnished": null,
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/893029784"
+  }
+ },
+ {
+  "key": "zap:2474553309",
+  "keys": [
+   "zap:2474553309"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 2800,
+  "total": 4000,
+  "area": 81,
+  "bedrooms": 2,
+  "title": "",
+  "address": "Rua Carlos de Laet 67",
+  "published": "2020-02-10T11:11:20.660000+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Saens Peña",
+   394
+  ],
+  "furnished": null,
+  "urls": {
+   "zap": "https://www.zapimoveis.com.br/imovel/2474553309/",
+   "vivareal": "https://www.vivareal.com.br/imovel/2474553309/"
+  }
+ },
+ {
+  "key": "quintoandar:892839917",
+  "keys": [
+   "quintoandar:892839917"
+  ],
+  "neighborhood": "Tijuca",
+  "rent": 3500,
+  "total": 3850,
+  "area": 75,
+  "bedrooms": 3,
+  "title": "Aluguel de apartamento na Tijuca com 3 quartos.",
+  "address": "Rua Radmacker",
+  "published": "2018-08-03T02:17:43+00:00",
+  "published_known": true,
+  "new": true,
+  "metro": [
+   "Uruguai",
+   609
+  ],
+  "furnished": null,
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/892839917"
+  }
+ },
+ {
+  "key": "quintoandar:100001510",
+  "keys": [
+   "quintoandar:100001510"
+  ],
+  "neighborhood": "Centro",
+  "rent": 3200,
+  "total": 3200,
+  "area": 40,
+  "bedrooms": 1,
+  "title": "",
+  "address": "Praça da República",
+  "published": null,
+  "published_known": false,
+  "new": false,
+  "metro": [
+   "Central do Brasil",
+   567
+  ],
+  "furnished": "mobiliado",
+  "urls": {
+   "quintoandar": "https://www.quintoandar.com.br/imovel/100001510"
+  }
+ }
+]

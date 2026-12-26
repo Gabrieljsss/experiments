@@ -1,0 +1,72 @@
+{
+ "Glória": {
+  "n": 14,
+  "total_listed": 14,
+  "median_rent": 3900,
+  "median_condo": 805,
+  "median_rent_plus_condo": 4861,
+  "median_rent_per_m2": 81.1,
+  "median_area": 63,
+  "1q_rent_plus_condo": 4423,
+  "1q_n": 5,
+  "2q_rent_plus_condo": 7756,
+  "2q_n": 8,
+  "share_le_4000": 14
+ },
+ "Flamengo": {
+  "n": 81,
+  "total_listed": 81,
+  "median_rent": 4800,
+  "median_condo": 1100,
+  "median_rent_plus_condo": 6150,
+  "median_rent_per_m2": 75.0,
+  "median_area": 70,
+  "1q_rent_plus_condo": 5460,
+  "1q_n": 34,
+  "2q_rent_plus_condo": 7000,
+  "2q_n": 41,
+  "share_le_4000": 7
+ },
+ "Copacabana": {
+  "n": 251,
+  "total_listed": 260,
+  "median_rent": 5000,
+  "median_condo": 1218,
+  "median_rent_plus_condo": 6570,
+  "median_rent_per_m2": 80.0,
+  "median_area": 66,
+  "1q_rent_plus_condo": 5367,
+  "1q_n": 100,
+  "2q_rent_plus_condo": 7054,
+  "2q_n": 125,
+  "share_le_4000": 7
+ },
+ "Tijuca": {
+  "n": 86,
+  "total_listed": 86,
+  "median_rent": 2800,
+  "median_condo": 977,
+  "median_rent_plus_condo": 3794,
+  "median_rent_per_m2": 40.6,
+  "median_area": 70,
+  "1q_rent_plus_condo": 3034,
+  "1q_n": 14,
+  "2q_rent_plus_condo": 3750,
+  "2q_n": 55,
+  "share_le_4000": 60
+ },
+ "Nova Friburgo – Centro": {
+  "n": 12,
+  "total_listed": 12,
+  "median_rent": 1900,
+  "median_condo": 529,
+  "median_rent_plus_condo": 2448,
+  "median_rent_per_m2": 27.4,
+  "median_area": 77,
+  "1q_rent_plus_condo": 1990,
+  "1q_n": 1,
+  "2q_rent_plus_condo": 2730,
+  "2q_n": 11,
+  "share_le_4000": 92
+ }
+}
